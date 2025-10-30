@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1761227464 source:c:\users\m\desktop\osnove_programiranja\kolegicin_rox\main.cpp
+	<iostream>
+	<string>
+	<cmath>
+
